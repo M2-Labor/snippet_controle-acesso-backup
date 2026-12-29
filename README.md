@@ -1,5 +1,7 @@
 # controle-acesso-backup
 
+![Banner](assets/banner.svg)
+
 [![CI](https://github.com/M2-Labor/snippet_controle-acesso-backup/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_controle-acesso-backup/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-10%20passed-brightgreen)
 
